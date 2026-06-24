@@ -1,0 +1,11 @@
+Name: Mufiz Shaikh
+
+Learning:
+- Linux
+- Git
+- GitHub
+- Docker
+- Kubernetes
+- Jenkins 
+Goal:
+Become a DevOps Engineer.
