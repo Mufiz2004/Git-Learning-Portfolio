@@ -1,0 +1,20 @@
+Day 1
+Learned Git Init
+
+Day 2
+Learned Git Add
+
+Day 3
+Learned Commit
+
+Day 4
+Learned Branches
+
+Day 5
+Learned Merge
+
+Day 6
+Connected Local Repo to GitHub
+
+Day 7
+Successfully pushed code
