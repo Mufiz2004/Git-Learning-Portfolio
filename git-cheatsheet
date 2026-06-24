@@ -1,0 +1,79 @@
+# Git Cheat Sheet
+
+## Create Repository
+
+```bash
+git init
+```
+
+Creates a new Git repository.
+
+---
+
+## Check Status
+
+```bash
+git status
+```
+
+Shows the current status of your repository.
+
+---
+
+## Add Files
+
+```bash
+git add .
+```
+
+Stages all changes.
+
+---
+
+## Commit Changes
+
+```bash
+git commit -m "Your message"
+```
+
+Saves your changes.
+
+---
+
+## Create Branch
+
+```bash
+git branch feature-name
+```
+
+Creates a new branch.
+
+---
+
+## Switch Branch
+
+```bash
+git checkout feature-name
+```
+
+Moves to another branch.
+
+---
+
+## Merge Branch
+
+```bash
+git merge feature-name
+```
+
+Merges a branch into the current branch.
+
+---
+
+## Push to GitHub
+
+```bash
+git push origin main
+```
+
+Uploads your project to GitHub.
