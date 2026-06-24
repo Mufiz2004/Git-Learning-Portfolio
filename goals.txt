@@ -1,0 +1,10 @@
+Short Term Goals
+
+✓ Learn Git
+✓ Learn Docker
+✓ Learn Kubernetes
+✓ Learn Jenkins
+
+Long Term Goal
+
+Become a DevOps Engineer.
